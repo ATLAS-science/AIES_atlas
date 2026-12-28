@@ -1,0 +1,24 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: aies                       # short id, lower case; ids of papers start with it ("aies2025:004")
+short: AIES
+name: "AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/AIES_atlas
+site: https://atlas-science.github.io/AIES_atlas/
+intro: >-
+  Every circle is a person who took part in AIES (the AAAI/ACM Conference on AI, Ethics, and Society): what artificial
+  intelligence does to people and how to keep it fair. For example, may a program decide who gets a loan, and who
+  answers when it is wrong? The first three meetings (2018-2020) were held together with the AAAI conference.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at AIES.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the keynotes, panels and session chairs (the proceedings list the papers only).
+talks_note: >-
+  Student abstracts and invited talks are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.
