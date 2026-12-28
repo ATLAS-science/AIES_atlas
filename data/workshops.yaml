@@ -1,0 +1,11 @@
+# All AIES conferences. n = the number of the conference (every year since 2018). The first three met together with AAAI (host).
+# Days and places: the titles of the proceedings in dblp (read 2026-12-28); 2022: the site https://www.aies-conference.com/2022/ (dblp prints the days of 2021).
+# checked: true = the days were read on the record of the proceedings.
+- {n: 1, year: 2018, dates: "February 2-3, 2018", place: "New Orleans, LA, USA", web: "https://doi.org/10.1145/3278721", program: "aies2018.txt", checked: true, host: aaai}
+- {n: 2, year: 2019, dates: "January 27-28, 2019", place: "Honolulu, HI, USA", web: "https://doi.org/10.1145/3306618", program: "aies2019.txt", checked: true, host: aaai}
+- {n: 3, year: 2020, dates: "February 7-8, 2020", place: "New York, NY, USA", web: "https://doi.org/10.1145/3375627", program: "aies2020.txt", checked: true, host: aaai}
+- {n: 4, year: 2021, dates: "May 19-21, 2021", place: "online", web: "https://doi.org/10.1145/3461702", program: "aies2021.txt", checked: true}
+- {n: 5, year: 2022, dates: "August 1-3, 2022", place: "Oxford, UK", web: "https://doi.org/10.1145/3514094", program: "aies2022.txt", checked: true}
+- {n: 6, year: 2023, dates: "August 8-10, 2023", place: "Montréal, Canada", web: "https://doi.org/10.1145/3600211", program: "aies2023.txt", checked: true}
+- {n: 7, year: 2024, dates: "October 21-23, 2024", place: "San Jose, CA, USA", web: "https://ojs.aaai.org/index.php/AIES/issue/archive", program: "aies2024.txt", checked: true}
+- {n: 8, year: 2025, dates: "October 20-22, 2025", place: "Madrid, Spain", web: "https://ojs.aaai.org/index.php/AIES/issue/archive", program: "aies2025.txt", checked: true}

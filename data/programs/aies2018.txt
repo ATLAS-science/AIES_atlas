@@ -1,0 +1,82 @@
+# AIES 2018
+# source: https://dblp.org/db/conf/aies/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+The Great AI/Robot Jobs Scare: Reality or ... Not Reality of Automation Fear Redux | Richard B. Freeman {Richard B. Freeman Dblpchfxdeic}; Jason Furman {Jason Furman Dblpcddxbigg}
+AI Decisions, Risk, and Ethics: Beyond Value Alignment | Patrick Lin {Patrick Lin Dblpfcxhffjyc}
+Sub-committee Approval Voting and Generalized Justified Representation Axioms | Haris Aziz {Haris Aziz Dblpghxcjgh}; Barton E. Lee {Barton E. Lee Dblpcajxjfea}
+Purple Feed: Identifying High Consensus News Posts on Social Media | Mahmoudreza Babaei {Mahmoudreza Babaei Dblpeixbacjd}; Juhi Kulshrestha {Juhi Kulshrestha Dblphdxbaaec}; Abhijnan Chakraborty {Abhijnan Chakraborty Dblpbbgxbghi}; Fabrício Benevenuto {Fabrício Benevenuto Dblpjaxcihi}; Krishna P. Gummadi {Krishna P. Gummadi Dblpgxpkrishnagummadi}; Adrian Weller {Adrian Weller Dblphdxidce}
+Companion Robots: the Hallucinatory Danger of Human-Robot Interactions | Piercosma Bisconti Lucidi {Piercosma Bisconti Dblpcddxcgfj}; Daniele Nardi {Daniele Nardi Dblpnxdanielenardi}
+Cake, Death, and Trolleys: Dilemmas as benchmarks of ethical decision-making | Edvard P. Bjørgen {Edvard P. Bjørgen Dblpcddxbfii}; Simen Madsen {Simen Madsen Dblpcddxccea}; Therese S. Bjørknes {Therese S. Bjørknes Dblpcddxcgdb}; Fredrik V. Heimsæter {Fredrik V. Heimsæter Dblpcddxbhbd}; Robin Håvik {Robin Håvik Dblpcddxbjde}; Morten Linderud {Morten Linderud Dblpcddxbgha}; Per-Niklas Longberg {Per-Niklas Longberg Dblpcddxbidh}; Louise A. Dennis {Louise A. Dennis Dblpfixbhfa}; Marija Slavkovik {Marija Slavkovik Dblpeaxchje}
+Incorrigibility in the CIRL Framework | Ryan Carey {Ryan Carey Dblpcagxggaf}
+An AI Race for Strategic Advantage: Rhetoric and Risks | Stephen Cave {Stephen Cave Dblpcddxbibc}; Seán S. ÓhÉigeartaigh {Seán S. ÓhÉigeartaigh Dblpbeixhcad}
+Utilizing Housing Resources for Homeless Youth Through the Lens of Multiple Multi-Dimensional Knapsacks | Hau Chan {Hau Chan Dblpeixjcic}; Long Tran-Thanh {Long Tran-Thanh Dblpegxiddd}; Bryan Wilder {Bryan Wilder Dblpbgexbgei}; Eric Rice {Eric Rice Dblpdcxdhgi}; Phebe Vayanos {Phebe Vayanos Dblpaixdjae}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Sociotechnical Systems and Ethics in the Large | Amit K. Chopra {Amit K. Chopra Dblpdhxgbae}; Munindar P. Singh {Munindar P. Singh Dblpsxmunindarpsingh}
+Towards an "Ethics by Design" Methodology for AI Research Projects | Mathieu d'Aquin {Mathieu d'Aquin Dblpffxehhg}; Pinelopi Troullinou {Pinelopi Troullinou Dblpcagxddja}; Noel E. O'Connor {Noel E. O'Connor Dblpabxceih}; Aindrias Cullen {Aindrias Cullen Dblpcddxcfbb}; Gráinne Faller {Gráinne Faller Dblpcddxccaj}; Louise Holden {Louise Holden Dblpcddxcbcf}
+Ethics by Design: Necessity or Curse? | Virginia Dignum {Virginia Dignum Dblpdxvdignum}; Matteo Baldoni {Matteo Baldoni Dblpbxmatteobaldoni}; Cristina Baroglio {Cristina Baroglio Dblpbxcristinabaroglio}; Maurizio Caon {Maurizio Caon Dblpgixjhig}; Raja Chatila {Raja Chatila Dblpgjxgaif}; Louise A. Dennis {Louise A. Dennis Dblpfixbhfa}; Gonzalo Génova {Gonzalo Génova Dblpejxfdfa}; Galit Haim {Galit Haim Dblpbbixeaeh}; Malte S. Kließ {Malte S. Kließ Dblpbfexfibe}; Maite López-Sánchez {Maite López-Sánchez Dblpcjxcjjb}; Roberto Micalizio {Roberto Micalizio Dblphjxdfbc}; Juan Pavón {Juan Pavón Dblpfgxihg}; Marija Slavkovik {Marija Slavkovik Dblpeaxchje}; Matthijs H. J. Smakman {Matthijs H. J. Smakman Dblpcddxcadd}; Marlies van Steenbergen {Marlies van Steenbergen Dblpadxiaf}; Stefano Tedeschi {Stefano Tedeschi Dblpbjgxaifb}; Leon van der Torre {Leendert W. N. van der Torre Dblptxleendertwnvandertorre}; Serena Villata {Serena Villata Dblpiexfaaj}; Tristan de Wildt {Tristan de Wildt Dblpcddxbhjh}
+Measuring and Mitigating Unintended Bias in Text Classification | Lucas Dixon {Lucas Dixon Dblpdjxgifd}; John Li {John Li Dblpgixfeig}; Jeffrey Sorensen {Jeffrey Sorensen Dblpffxfddb}; Nithum Thain {Nithum Thain Dblpjjxhgbb}; Lucy Vasserman {Lucy Vasserman Dblpbhdxggaa}
+On the Distinction between Implicit and Explicit Ethical Agency | Sjur K. Dyrkolbotn {Sjur K. Dyrkolbotn Dblpghxbbcfb}; Truls Pedersen {Truls Pedersen Dblpgbxbbcgi}; Marija Slavkovik {Marija Slavkovik Dblpeaxchje}
+Rationalization: A Neural Machine Translation Approach to Generating Natural Language Explanations | Upol Ehsan {Upol Ehsan Dblpbjfxgaje}; Brent Harrison {Brent Harrison Dblpgbxiica}; Larry Chan {Larry Chan Dblpbhgxebij}; Mark O. Riedl {Mark O. Riedl Dblprxmarkoriedl}
+Jill Watson Doesn't Care if You're Pregnant: Grounding AI Ethics in Empirical Studies | Bobbie Lynn Eicher {Bobbie Lynn Eicher Dblpcjexgjji}; Lalith Polepeddi {Lalith Polepeddi Dblpjjxjihc}; Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+Regulating Artificial Intelligence: Proposal for a Global Solution | Olivia Johanna Erdélyi {Olivia Johanna Erdélyi Dblpbcaxcjaj}; Judy Goldsmith {Judy Goldsmith Dblpgxjudygoldsmith}
+Value Alignment, Fair Play, and the Rights of Service Robots | Daniel Estrada {Daniel Estrada Dblpbhfxhcaj}
+Fairness in Relational Domains | Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh}; Behrouz Babaki {Behrouz Babaki Dblpbefxbgid}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}
+Adapting a Kidney Exchange Algorithm to Align with Human Values | Rachel Freedman {Rachel Freedman Dblpcbixhbji}; Jana Schaich Borg {Jana Schaich Borg Dblpaaxffcf}; Walter Sinnott-Armstrong {Walter Sinnott-Armstrong Dblpigxicgh}; John P. Dickerson {John P. Dickerson Dblphfxiehj}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Non-Discriminatory Machine Learning through Convex Fairness Criteria | Naman Goel {Naman Goel Dblpbgdxdigc}; Mohammad Yaghini {Mohammad Yaghini Dblpbhfxbfff}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+An Education Model of Reasonable and Good-Faith Effort for Autonomous Systems | Cindy M. Grimm {Cindy M. Grimm Dblpgxcindygrimm}; William D. Smart {William D. Smart Dblpfexbded}; Woodrow Hartzog {Woodrow Hartzog Dblpeaxiagi}
+Rethinking AI Strategy and Policy as Entangled Super Wicked Problems | Ross Gruetzemacher {Ross Gruetzemacher Dblpbiixjjef}
+Ethical Challenges in Data-Driven Dialogue Systems | Peter Henderson {Peter Henderson Dblphxpeterhendersonc}; Koustuv Sinha {Koustuv Sinha Dblpcbaxaija}; Nicolas Angelard-Gontier {Nicolas Angelard-Gontier Dblpcadxjega}; Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}; Genevieve Fried {Genevieve Fried Dblpcbaxaihf}; Ryan Lowe {Ryan Lowe Dblpbccxdfgd}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+Toward Non-Intuition-Based Machine and Artificial Intelligence Ethics: A Deontological Approach Based on Modal Logic | John N. Hooker {John N. Hooker Dblphxjohnnhooker}; Tae Wan Kim {Tae Wan Kim Dblphjxcefd}
+Always Lurking: Understanding and Mitigating Bias in Online Human Trafficking Detection | Kyle Hundman {Kyle Hundman Dblpcadxabcc}; Thamme Gowda {Thamme Gowda Dblpbjbxjeei}; Mayank Kejriwal {Mayank Kejriwal Dblpbcexcbch}; Benedikt Boecking {Benedikt Boecking Dblpbegxabgi}
+Transparency and Explanation in Deep Reinforcement Learning Neural Networks | Rahul Iyer {Rahul Iyer Dblpibxhbcf}; Yuezhang Li {Yuezhang Li Dblpbhexjiid}; Huao Li {Huao Li Dblpdaxhid}; Michael Lewis {Michael Lewis Dblpihxbbidyb}; Ramitha Sundar {Ramitha Sundar Dblpccdxabhe}; Katia P. Sycara {Katia P. Sycara Dblpsxkatiapsycara}
+Socially-Aware Navigation Using Topological Maps and Social Norm Learning | Collin Johnson {Collin Johnson Dblpbcdxgfjg}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Meritocratic Fairness for Infinite and Contextual Bandits | Matthew Joseph {Matthew Joseph Dblpbiaxfgbi}; Michael J. Kearns {Michael Kearns Dblphixgifi}; Jamie Morgenstern {Jamie Morgenstern Dblpgexigba}; Seth Neel {Seth Neel Dblpbiixgeag}; Aaron Roth {Aaron Roth Dblpiaxddbb}
+Opportunities and Challenges for Artificial Intelligence in India | Shivaram Kalyanakrishnan {Shivaram Kalyanakrishnan Dblpbgxeeba}; Rahul Alex Panicker {Rahul Alex Panicker Dblpcddxbgah}; Sarayu Natarajan {Sarayu Natarajan Dblpcddxciif}; Shreya Rao {Shreya Rao Dblpcddxcbcd}
+Real-Time Inference of User Types to Assist with more Inclusive and Diverse Social Media Activism Campaigns | Habib Karbasian {Habib Karbasian Dblpcbixgegd}; Hemant Purohit {Hemant Purohit Dblphhxdjaeohio}; Rajat Handa {Rajat Handa Dblpcbixfjag}; Aqdas Malik {Aqdas Malik Dblpbghxbcji}; Aditya Johri {Aditya Johri Dblpfixffgd}
+Inverse Norm Conflict Resolution | Daniel Kasenberg {Daniel Kasenberg Dblpcacxbidc}; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh}
+Norms, Rewards, and the Intentional Stance: Comparing Machine Learning Approaches to Ethical Training | Daniel Kasenberg {Daniel Kasenberg Dblpcacxbidc}; Thomas Arnold {Thomas Arnold Dblpebxdhdhyb}; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh}
+Margins and Opportunity | Shiva Kaul {Shiva Kaul Dblpcddxbgdg}
+A Computational Model of Commonsense Moral Decision Making | Richard Kim {Richard Kim Dblpbeaxjadc}; Max Kleiman-Weiner {Max Kleiman-Weiner Dblpbgaxhfjf}; Andrés Abeliuk {Andrés Abeliuk Dblpbbixggee}; Edmond Awad {Edmond Awad Dblpbegxaica}; Sohan Dsouza {Sohan Dsouza Dblpbcixehce}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}; Iyad Rahwan {Iyad Rahwan Dblpbhxfcf}
+When Do People Want AI to Make Decisions? | Max F. Kramer {Max F. Kramer Dblpcddxcjfc}; Jana Schaich Borg {Jana Schaich Borg Dblpaaxffcf}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}; Walter Sinnott-Armstrong {Walter Sinnott-Armstrong Dblpigxicgh}
+Impacts on Trust of Healthcare AI | Emily LaRosa {Emily LaRosa Dblpcddxcdgf}; David Danks {David Danks Dblpjjxeajh}
+Regulating Autonomous Vehicles: A Policy Proposal | Alex John London {Alex John London Dblpbijxcbea}; David Danks {David Danks Dblpjjxeajh}
+Preferences and Ethical Principles in Decision Making | Andrea Loreggia {Andrea Loreggia Dblpbchxhddc}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}
+Regulating for 'Normal AI Accidents': Operational Lessons for the Responsible Governance of Artificial Intelligence Deployment | Matthijs M. Maas {Matthijs M. Maas Dblpcddxbicj}
+What's up with Privacy?: User Preferences and Privacy Concerns in Intelligent Personal Assistants | Lydia Manikonda {Lydia Manikonda Dblpifxbaiah}; Aditya Deotale {Aditya Deotale Dblpcbaxajbj}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+Fairness in Deceased Organ Matching | Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}; Abdallah Saffidine {Abdallah Saffidine Dblpjjxhfjj}; Toby Walsh {Toby Walsh Dblpigxcfhg}
+Fair Forests: Regularized Tree Induction to Minimize Model Bias | Edward Raff {Edward Raff Dblpcaexddgj}; Jared Sylvester {Jared Sylvester Dblpfixbeb}; Steven Mills {Steven Mills Dblpcaxjhe}
+A Framework for Grounding the Moral Status of Intelligent Machines | Michael R. Scheessele {Michael R. Scheessele Dblpifxcegb}
+Partially Generative Neural Networks for Gang Crime Classification with Partial Information | Sungyong Seo {Sungyong Seo Dblpbhixdcaj}; Hau Chan {Hau Chan Dblpeixjcic}; P. Jeffrey Brantingham {P. Jeffrey Brantingham Dblpjaxbbajc}; Jorja Leap {Jorja Leap Dblpcddxcfjj}; Phebe Vayanos {Phebe Vayanos Dblpaixdjae}; Milind Tambe {Milind Tambe Dblpghxcggh}; Yan Liu {Yan Liu Dblplxyanliuc}
+Exploiting Moral Values to Choose the Right Norms | Marc Serramia {Marc Serramia Dblpbifxeiic}; Maite López-Sánchez {Maite López-Sánchez Dblpcjxcjjb}; Juan A. Rodríguez-Aguilar {Juan A. Rodríguez-Aguilar Dblpaexgdec}; Javier Morales {Javier Morales Dblpgfxdajh}; Michael J. Wooldridge {Michael J. Wooldridge Dblpwxmichaelwooldridge}; Carlos Ansótegui {Carlos Ansótegui Dblpdcxcfgh}
+Towards Provably Moral AI Agents in Bottom-up Learning Frameworks | Nolan P. Shaw {Nolan P. Shaw Dblpcdcxiedg}; Andreas Stöckel {Andreas Stöckel Dblpcagxbihh}; Ryan W. Orr {Ryan W. Orr Dblpcbcxefcj}; Thomas Finn Lidbetter {Thomas Finn Lidbetter Dblpbigxichd}; Robin Cohen {Robin Cohen Dblpcexeeb}
+Embodiment, Anthropomorphism, and Intellectual Property Rights for AI Creations | Deepak Somaya {Deepak Somaya Dblpbbjxiaga}; Lav R. Varshney {Lav R. Varshney Dblpdgxeaci}
+Towards Composable Bias Rating of AI Services | Biplav Srivastava {Biplav Srivastava Dblpddxeebb}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}
+Socialbots Supporting Human Rights | Pablo Suárez-Serrato {Pablo Suárez-Serrato Dblpdbxcjb}; Eduardo Iván Velázquez Richards {Eduardo Iván Velázquez Richards Dblpcbdxiage}; Mehrdad Yazdani {Mehrdad Yazdani Dblpfexhbid}
+Designing Non-greedy Reinforcement Learning Agents with Diminishing Reward Shaping | Fan-Yun Sun {Fan-Yun Sun Dblpcchxdabg}; Yen-Yu Chang {Yen-Yu Chang Dblpbffxadbj}; Yueh-Hua Wu {Yueh-Hua Wu Dblpcbbxhcbc}; Shou-De Lin {Shou-De Lin Dblpgaxhbca}
+Distill-and-Compare: Auditing Black-Box Models Using Transparent Model Distillation | Sarah Tan {Sarah Tan Dblpcahxicgc}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}; Giles Hooker {Giles Hooker Dblpeaxdhj}; Yin Lou {Yin Lou Dblpebxhffb}
+Software Malpractice in the Age of AI: A Guide for the Wary Tech Company | Daniel L. Tobey {Daniel L. Tobey Dblpcddxceae}
+The Dark Side of Ethical Robots | Dieter Vanderelst {Dieter Vanderelst Dblpjixchjg}; Alan F. T. Winfield {Alan F. T. Winfield Dblpwxalanftwinfield}
+Modeling Epistemological Principles for Bias Mitigation in AI Systems: An Illustration in Hiring Decisions | Marisa Vasconcelos {Marisa Vasconcelos Dblpbhxgeaf}; Carlos Cardonha {Carlos Cardonha Dblphaxiaee}; Bernardo Gonçalves {Bernardo Gonçalves Dblpdfxbiia}
+An Autonomous Architecture that Protects the Right to Privacy | Alan R. Wagner {Alan R. Wagner Dblpefxbifg}
+Mitigating Unwanted Biases with Adversarial Learning | Brian Hu Zhang {Brian Hu Zhang Dblpcbdxicbb}; Blake Lemoine {Blake Lemoine Dblpdfxhhac}; Margaret Mitchell {Margaret Mitchell Dblpfgxcifg}
+Privacy-Preserving Machine Learning Based Data Analytics on Edge Devices | Jianxin Roger Zhao {Jianxin Roger Zhao Dblpbjhxjedi}; Richard Mortier {Richard Mortier Dblpcixfbff}; Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}; Liang Wang {Liang Wang Dblpfgxeejjyj}
+Data Driven Techniques for Organizing Scientific Articles Relevant to Biomimicry | Yuanshuo Zhao {Yuanshuo Zhao Dblpcddxcjaa}; Ioana Baldini {Ioana Baldini Dblpbeaxcccj}; Prasanna Sattigeri {Prasanna Sattigeri Dblpaaxheci}; Inkit Padhi {Inkit Padhi Dblpbiixjaji}; Yoong Keok Lee {Yoong Keok Lee Dblpjbxccii}; Ethan Smith {Ethan Smith Dblpjhxcdi}
+Computational Perspectives on Social Good and Access to Opportunity | Rediet Abebe {Rediet Abebe Dblpbjaxhffc}
+Explanatory Dialogs: Towards Actionable, Interactive Explanations | Gagan Bansal {Gagan Bansal Dblpbehxcafi}
+Legal, Ethical, Customizable Artificial Intelligence | Joseph A. Blass {Joseph A. Blass Dblpbgaxjjbe}
+Balancing Privacy and Utility with Pattern Based Activity Detection: Extended Abstract | Cassandra Carley {Cassandra Carley Dblpbhgxajbe}
+Nurturing the Companion ChatBot | Gong Chen {Gong Chen Dblpejxeffdyg}
+Giving AI a Theory of Mind | Bobbie Lynn Eicher {Bobbie Lynn Eicher Dblpcjexgjji}
+AI Risk Mitigation Through Democratic Governance: Introducing the 7-Dimensional AI Risk Horizon | Colin Garvey {Colin Garvey Dblpcbixheda}
+Justice Beyond Utility in Artificial Intelligence | Lily Hu {Lily Hu Dblpcadxijfc}
+Learning and Obeying Conflicting Norms in Stochastic Domains | Daniel Kasenberg {Daniel Kasenberg Dblpcacxbidc}
+Speed And Accuracy Are Not Enough! Trustworthy Machine Learning | Shiva Kaul {Shiva Kaul Dblpcddxbgdg}
+A Win for Society! Conquering Barriers to Fair Elections | Barton E. Lee {Barton E. Lee Dblpcajxjfea}
+Optimal Contest Design for Multi-Agent Systems | Priel Levy {Priel Levy Dblpbhixifjb}
+Ethics in Norm Decision Making | Marc Serramia {Marc Serramia Dblpbifxeiic}
+An Axiomatic Approach to Explain Computer Generated Decisions: Extended Abstract | Martin Strobel {Martin Strobel Dblpcbxhdbyb}
+Interpretable Approaches to Detect Bias in Black-Box Models | Sarah Tan {Sarah Tan Dblpcahxicgc}
+Accountable Agents and Where to Find Them | Stefano Tedeschi {Stefano Tedeschi Dblpbjgxaifb}
+Towards a Computational Sustainability for AI/ML to Foster Responsibility | Eva Thelisson {Eva Thelisson Dblpcaexcjfj}
+The Design of Human Oversight in Autonomous Weapon Systems | Ilse Verdiesen {Ilse Verdiesen Dblpbifxeaca}
+Overtrust of Robots in High-Risk Scenarios | Jin Xu {Jin Xu Dblpjhxdcgfybc}
